@@ -1,4 +1,3 @@
-import { pipeline } from "@huggingface/transformers";
 import type { FeatureExtractionPipeline } from "@huggingface/transformers";
 
 /**
@@ -9,13 +8,22 @@ import type { FeatureExtractionPipeline } from "@huggingface/transformers";
  * are compatible with Chroma's cosine space.
  */
 const MODEL = "Xenova/all-MiniLM-L6-v2";
-let extractorPromise: Promise<FeatureExtractionPipeline> | null = null;
+let extractorPromise: Promise<FeatureExtractionPipeline | null> | null = null;
 
-function getExtractor(): Promise<FeatureExtractionPipeline> {
+/**
+ * Loaded lazily so environments without the native ONNX runtime (for example
+ * some serverless platforms) can still serve answers via the keyword fallback.
+ */
+function getExtractor(): Promise<FeatureExtractionPipeline | null> {
   if (!extractorPromise) {
-    extractorPromise = pipeline("feature-extraction", MODEL, {
-      dtype: "q8",
-    });
+    extractorPromise = (async () => {
+      try {
+        const { pipeline } = await import("@huggingface/transformers");
+        return await pipeline("feature-extraction", MODEL, { dtype: "q8" });
+      } catch {
+        return null;
+      }
+    })();
   }
   return extractorPromise;
 }
@@ -26,6 +34,9 @@ export const EMBEDDING_DIMENSION = 384;
 export async function embedTexts(texts: string[]): Promise<number[][]> {
   if (texts.length === 0) return [];
   const extractor = await getExtractor();
+  if (!extractor) {
+    throw new Error("Embedding model is unavailable in this environment.");
+  }
   const output = await extractor(texts, {
     pooling: "mean",
     normalize: true,
