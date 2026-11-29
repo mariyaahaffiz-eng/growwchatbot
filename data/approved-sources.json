@@ -1,0 +1,122 @@
+{
+  "lastUpdated": "27 Nov 2026",
+  "scopeNote": "Only the five approved Groww URLs are loaded. No internal links, app back-ends, third-party blogs, or other pages are used.",
+  "sources": [
+    {
+      "id": "amc-hdfc",
+      "title": "HDFC Mutual Fund — AMC overview",
+      "url": "https://groww.in/mutual-funds/amc/hdfc-mutual-funds",
+      "kind": "amc",
+      "facts": {
+        "amcName": "HDFC Mutual Fund",
+        "aum": "₹9,33,671.14 Cr",
+        "schemeCount": "84",
+        "amcAge": "26 years",
+        "incorporationDate": "10 Dec 1999",
+        "sebiApproval": "30 June 2000",
+        "registrationNumber": "MF/044/00/6",
+        "trustee": "HDFC Trustee Company Ltd",
+        "registrar": "Cams",
+        "mdCeo": "Navneet Munot",
+        "statementNote": "The approved Groww pages do not provide capital-gains statement download steps."
+      }
+    },
+    {
+      "id": "hdfc-large-cap",
+      "title": "HDFC Large Cap Fund Direct Growth",
+      "url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
+      "kind": "scheme",
+      "scheme": "HDFC Large Cap Fund Direct Growth",
+      "shortName": "Large Cap",
+      "aliases": ["large cap", "large-cap", "hdfc large cap", "hdfc large cap fund", "hdfc large"],
+      "facts": {
+        "category": "Equity",
+        "subCategory": "Large Cap",
+        "risk": "Very High",
+        "expenseRatio": "0.99%",
+        "minSip": "₹100",
+        "minLumpsum": "₹100",
+        "exitLoad": "1% if redeemed within 1 year",
+        "benchmark": "NIFTY 100 Total Return Index",
+        "objective": "long-term capital appreciation/income by investing predominantly in Large-Cap companies",
+        "fundManager": "Rahul Baijal",
+        "navDate": "27 Nov 2026",
+        "nav": "₹1,283.74",
+        "factsheetNote": "The Groww page includes a Scheme Information Document reference."
+      }
+    },
+    {
+      "id": "hdfc-flexi-cap",
+      "title": "HDFC Flexi Cap Direct Plan Growth",
+      "url": "https://groww.in/mutual-funds/hdfc-equity-fund-direct-growth",
+      "kind": "scheme",
+      "scheme": "HDFC Flexi Cap Direct Plan Growth",
+      "shortName": "Flexi Cap",
+      "aliases": ["flexi cap", "flexicap", "hdfc flexi cap", "hdfc flexi cap fund", "hdfc equity fund"],
+      "facts": {
+        "category": "Equity",
+        "subCategory": "Flexi Cap",
+        "risk": "Very High",
+        "expenseRatio": "0.74%",
+        "minSip": "₹100",
+        "minLumpsum": "₹100",
+        "exitLoad": "1% if redeemed within 1 year",
+        "benchmark": "NIFTY 500 Total Return Index",
+        "objective": "capital appreciation/income from a portfolio predominantly invested in equity and equity-related instruments",
+        "fundManager": "Dhruv Muchhal; Amit Ganatra",
+        "navDate": "27 Nov 2026",
+        "nav": "₹2,410.36",
+        "factsheetNote": "The Groww page includes a Scheme Information Document reference."
+      }
+    },
+    {
+      "id": "hdfc-elss",
+      "title": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "url": "https://groww.in/mutual-funds/hdfc-elss-tax-saver-fund-direct-plan-growth",
+      "kind": "scheme",
+      "scheme": "HDFC ELSS Tax Saver Fund Direct Plan Growth",
+      "shortName": "ELSS",
+      "aliases": ["elss", "tax saver", "tax saver fund", "hdfc elss", "hdfc elss tax saver"],
+      "facts": {
+        "category": "Equity",
+        "subCategory": "ELSS",
+        "risk": "Very High",
+        "expenseRatio": "1.18%",
+        "minSip": "₹500",
+        "minLumpsum": "₹500",
+        "exitLoad": "Nil",
+        "lockIn": "3 years",
+        "benchmark": "NIFTY 500 Total Return Index",
+        "objective": "capital appreciation/income from a portfolio comprising predominantly of equity and equity-related instruments",
+        "fundManager": "Amar Kalkundrikar; Dhruv Muchhal",
+        "navDate": "27 Nov 2026",
+        "nav": "₹1,576.72",
+        "factsheetNote": "The Groww page includes a Scheme Information Document reference."
+      }
+    },
+    {
+      "id": "hdfc-mid-cap",
+      "title": "HDFC Mid Cap Fund Direct Growth",
+      "url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
+      "kind": "scheme",
+      "scheme": "HDFC Mid Cap Fund Direct Growth",
+      "shortName": "Mid Cap",
+      "aliases": ["mid cap", "midcap", "hdfc mid cap", "hdfc mid cap fund", "hdfc midcap"],
+      "facts": {
+        "category": "Equity",
+        "subCategory": "Mid Cap",
+        "risk": "Very High",
+        "expenseRatio": "0.73%",
+        "minSip": "₹100",
+        "minLumpsum": "₹100",
+        "exitLoad": "1% if redeemed within 1 year",
+        "benchmark": "NIFTY Midcap 150 Total Return Index",
+        "objective": "long-term capital appreciation/income by investing predominantly in Mid-Cap companies",
+        "fundManager": "Chirag Setalvad; Dhruv Muchhal",
+        "navDate": "27 Nov 2026",
+        "nav": "₹232.01",
+        "factsheetNote": "The Groww page includes a Scheme Information Document reference."
+      }
+    }
+  ]
+}
